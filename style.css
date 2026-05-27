@@ -1,0 +1,162 @@
+/* ====================================
+   1. CONFIGURAÇÕES GERAIS E VARIÁVEIS
+   ==================================== */
+:root {
+    --primary-blue: #0066cc;    /* Azul real vivo (identidade principal) */
+    --accent-cyan: #00b4d8;     /* Azul turquesa/Ciano (energia e destaque) */
+    --sky-blue: #4ea8de;        /* Azul celeste claro */
+    --dark-blue: #0a2540;       /* Azul marinho profundo para leitura e textos */
+    --bg-light: #eef6fc;        /* Fundo azul bem suave (substitui o cinza claro) */
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--dark-blue);
+    line-height: 1.6;
+}
+
+/* ====================================
+   2. CABEÇALHO (HEADER) HERO
+   ==================================== */
+header {
+    background: linear-gradient(135deg, rgba(10, 37, 64, 0.9), rgba(0, 102, 204, 0.75)), 
+                url('https://unsplash.com') no-repeat center center/cover;
+    color: var(--white);
+    text-align: center;
+    padding: 120px 20px;
+    border-bottom: 8px solid var(--accent-cyan);
+    box-shadow: 0 4px 15px rgba(10, 37, 64, 0.15);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.6rem;
+    color: var(--accent-cyan);
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* ====================================
+   3. CONTEÚDO PRINCIPAL
+   ==================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Seção de Introdução */
+.intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid var(--sky-blue);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.05);
+}
+
+.intro h2 {
+    color: var(--primary-blue);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: var(--dark-blue);
+}
+
+/* Grid de Cartões (Tópicos) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Estilização dos Cartões */
+.card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(10, 37, 64, 0.06);
+    border-top: 6px solid var(--primary-blue);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito de destaque ao passar o mouse */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 22px rgba(10, 37, 64, 0.15);
+    border-top-color: var(--accent-cyan);
+    background-color: #fafdff; /* Leve brilho azulado ao fundo */
+}
+
+.card h2 {
+    color: var(--primary-blue);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.card p {
+    color: var(--dark-blue);
+    font-size: 1.05rem;
+    opacity: 0.9; /* Deixa o texto suave mantendo a base azul */
+}
+
+/* Diferenciando as bordas dos cards para chamar atenção */
+.grid .card:nth-child(2) { border-top-color: var(--accent-cyan); }
+.grid .card:nth-child(3) { border-top-color: var(--sky-blue); }
+.grid .card:nth-child(4) { border-top-color: var(--dark-blue); }
+
+/* ====================================
+   4. RODAPÉ (FOOTER)
+   ==================================== */
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 4px solid var(--accent-cyan);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* ====================================
+   5. RESPONSIVIDADE (TELAS MENORES)
+   ==================================== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+    header p {
+        font-size: 1.2rem;
+    }
+    .intro h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+
